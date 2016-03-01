@@ -3,11 +3,11 @@
 ## Getting started
 
 ### Requirements
-  - Java Development Kit 8: [[Download JDK]](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html "JDK 8")
+  - Java Development Kit 8: [\[Download JDK\]](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html "JDK 8")
   
-  - Play Framework 2.3.x [[Download Play]](https://downloads.typesafe.com/typesafe-activator/1.3.7/typesafe-activator-1.3.7-minimal.zip "Play Framework 2.3.x") [[Installation instructions]](https://www.playframework.com/documentation/2.3.x/Installing "Play Installation instructions")
+  - Play Framework 2.3.x [\[Download Play\]](https://downloads.typesafe.com/typesafe-activator/1.3.7/typesafe-activator-1.3.7-minimal.zip "Play Framework 2.3.x") [\[Installation instructions\]](https://www.playframework.com/documentation/2.3.x/Installing "Play Installation instructions")
   
-  - An empty PostgreSQL database. [[Download PostgreSQL]](http://www.postgresql.org/download/ "PostgreSQL")
+  - An empty PostgreSQL database. [\[Download PostgreSQL\]](http://www.postgresql.org/download/ "PostgreSQL")
   
   - A local copy of the `lingoturk` directory
  
