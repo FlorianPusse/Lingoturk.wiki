@@ -16,8 +16,8 @@
 
    1. Open the `lingoturk/conf/application.conf` file in any text editor.
    
-   2. Create a new Application secret. (The Application secret will be used for cryptographic functions. Therefore, it should **never** be share with others!):
-   	- Open console and enter: `activator play-generate-secret`.
+   2. Create a new Application secret. (The Application secret will be used for cryptographic functions. Therefore, it should **never** be shared with others!):
+   	- Open console (inside the `lingoturk` directory) and enter: `activator play-generate-secret`.
   	- Replace `APPLICATION_SECRET` in the line `application.secret="APPLICATION_SECRET"` by the freshly created ApplicationSecret.
  
    3. Configure database connection:
