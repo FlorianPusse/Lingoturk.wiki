@@ -49,14 +49,15 @@
 ### Using LingoTurk
 
    1. Click `Create experiment`. You now have the option to either:
-+ Use one of the existing experiment templates to instantiate an experiment.
-+ Create a new experiment
++ Use one of the existing experiment type to instantiate an experiment.
++ Create a new experiment type: This case will be considered here: [Creating a new experiment type](https://github.com/FlorianPusse/Lingoturk/wiki/Creating-a-new-experiment-type)
    2. Click `Manage experiments`. You will be able to: 
 + publish
 + modify
++ view
 + or delete
-
-	 an experiment.
+       
+  an instantiated experiment or to download results.
    3.  ...
    
 tba.
