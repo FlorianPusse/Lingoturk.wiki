@@ -55,7 +55,7 @@ Since our main goal is to design a story completion experiment, we have to provi
 <p align="center">
 <img src="https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/storyCompletionCode.PNG" width="900">
 </p>
-Thus we add a simple <code>input</code>-element to our code. While the class <code>form-control</code> is just used for a prettier appearence, the <code>ng-model="question.answer"</code> attribute is much more meaningfull. It takes care of tracking the users results by storing them in the <code>answer</code> field of the <code>question</code> variable. Values in the <code>answer</code>-field will be sent back automatically to the server later on, which is why you should always store them there, unless you have some more advanced needs. 
+Thus we add a simple <code>input</code>-element to our code. While the class <code>form-control</code> is just used for a prettier appearence, the <code>ng-model="question.answer"</code> attribute is much more meaningful. It takes care of tracking the user's results by storing them in the <code>answer</code> field of the <code>question</code> variable. Values in the <code>answer</code>-field will be sent back automatically to the server later on, which is why you should always store them there, unless you have some more advanced needs that require manual configuration. 
 
 
 <br/>
@@ -68,7 +68,7 @@ Putting all that together, we get the following experiment:
 </p>
 </li>
 <li>
-Congratulations. We successfully implemented our story completion experiment. For common use cases such as the one described here we could also use one of the existing templates instead of creating the design from scratch. For more information you should take a look here: <a href="https://github.com/FlorianPusse/Lingoturk/wiki/Experiment-templates">Experiment templates</a>
+Congratulations. We successfully implemented our story completion experiment. For common use cases such as the one described here we could also use one of the existing templates instead of creating the design from scratch. For more information about that you should take a look here: <a href="https://github.com/FlorianPusse/Lingoturk/wiki/Experiment-templates">Experiment templates</a>
 </li>
 
 </ol>
