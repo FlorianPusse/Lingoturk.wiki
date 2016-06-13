@@ -15,7 +15,7 @@ Creating new experiment types is one of the most common tasks for an experimente
 Here are the basic steps you need to follow: 
 
 <ol>
-<li> The first thing you have to do is choosing a name for you new experiment type. This name must consist only of alphanumeric characters and must be unique amongst all experiment types. We choose "DEMOStoryCompletion" to be our experiment type name.</li>
+<li> The first thing you have to do is choosing a name for your new experiment type. This name must consist only of alphanumeric characters and must be unique amongst all experiment types. We choose "DEMOStoryCompletion" to be our experiment type name.</li>
 
 <li>The next step is to set the overall experimental condition.  Sometimes you want participants to see only one specific list you have, or you want to let them do as many as they want. This condition-handling functionality can be managed by choosing one of the available options that are displayed below the name input field. Since we do have only one list for our fictitious experiment, we can use the default value, which requires the participants to complete all items in this list. </li>
 
