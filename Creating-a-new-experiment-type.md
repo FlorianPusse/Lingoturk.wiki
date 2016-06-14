@@ -70,6 +70,4 @@ Putting all that together, we get the following experiment:
 <li>
 Congratulations. We successfully implemented our story completion experiment. For common use cases such as the one described here we could also use one of the existing templates instead of creating the design from scratch. For more information about that you should take a look here: <a href="https://github.com/FlorianPusse/Lingoturk/wiki/Experiment-templates">Experiment templates</a>
 </li>
-
 </ol>
-... tba. ...
