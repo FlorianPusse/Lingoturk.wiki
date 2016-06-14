@@ -27,8 +27,10 @@ Here are the basic steps you need to follow:
 
 ## Managing your newly created experiment type
 
+There's still more to do in designing your experiment.  In this section, we describe what to expect once you've generated the new experiment type.  In a nutshell, you've created an empty experiment template with no user interface.  Here we describe where to go to make your custom UI.
+
 <ol>
-<li> Now you've successfully created your new experiment type. That means LingoTurk creates some things internally that should correspond to the information you enetered before. At this point, LingoTurk adds your new experiment type to the overview page and you are able to instantiate your new experiment type, as it is described here: <a href="https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment">Instantiating an experiment</a></li>
+<li> Now you've successfully created your new experiment type. That means LingoTurk creates some things internally that should correspond to the information you entered before. At this point, LingoTurk adds your new experiment type to the overview page and you are able to instantiate your new experiment type, as it is described here: <a href="https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment">Instantiating an experiment</a></li>
 <li>When you view the instantiated experiment you will see something similar to the image below: 
 
 <p align="center">
@@ -43,7 +45,7 @@ As you can see, the data you specified when instantiating the experiment is load
 </li>
 
 <li>
-As you can see, the <code>{{question}}</code> in the HTML is replaced with the content of the question variable. As we want to display only the story-field to the participants, we can replace complete that statement to be <code>{{question.story}}</code>. When reloading the experiment you'll notice that the content of the panel has been updated to something more meaningful, as shown below:
+The <code>{{question}}</code> in the HTML is replaced with the content of the question variable. As we want to display only the story-field to the participants, we can replace complete that statement to be <code>{{question.story}}</code>. When reloading the experiment you'll notice that the content of the panel has been updated to something more meaningful, as shown below:
 
 <p align="center">
 <img src="https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/generatedExperimentUpdated.PNG" width="900">
@@ -55,7 +57,7 @@ Since our main goal is to design a story completion experiment, we have to provi
 <p align="center">
 <img src="https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/storyCompletionCode.PNG" width="900">
 </p>
-Thus we add a simple <code>input</code>-element to our code. While the class <code>form-control</code> is just used for a prettier appearence, the <code>ng-model="question.answer"</code> attribute is much more meaningful. It takes care of tracking the user's results by storing them in the <code>answer</code> field of the <code>question</code> variable. Values in the <code>answer</code>-field will be sent back automatically to the server later on, which is why you should always store them there, unless you have some more advanced needs that require manual configuration. 
+Thus we add a simple <code>input</code>-element to our code. While the class <code>form-control</code> is just used for a prettier appearance, the <code>ng-model="question.answer"</code> attribute is much more meaningful. It takes care of tracking the user's results by storing them in the <code>answer</code> field of the <code>question</code> variable. Values in the <code>answer</code>-field will be sent back automatically to the server later on, which is why you should always store them there, unless you have some more advanced needs that require manual configuration. 
 
 
 <br/>
