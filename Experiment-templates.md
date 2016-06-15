@@ -16,7 +16,7 @@ This code comprises of the following individual parts:
 
 | element/attribute  | meaning |
 | ------------- | ------------- |
-| ```<star-answer-panel>...</star-answer-panel>```  | defines the text answer panel itself  |
+| ```<text-answer-panel>...</text-answer-panel>```  | defines the text answer panel itself  |
 | ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
 | ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
 | ```content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"```  | The content attribute takes an object as argument. This object can have 3 entries: <ol><li>heading: Specifies the heading of the panel</li><li>text: specifies the text that is displayed to the participants (i.e. the main content of the panel)</li><li>instructions: specifies the instruction sentence between the text and the input field</li></ol>If one of those entries is not present, it will be considered as empty. |
@@ -25,18 +25,38 @@ This code comprises of the following individual parts:
 
 ![Star answer panel view](https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/starAnswerPanelSite.PNG)
 
+Star answer panels are quite similar to text answer panels except that they have a star rating system instead of a text input field. Their main use case is coarse granular rating experiment (e.g. very unlikely/unlikely/likely/very likely). How that looks like as code is shown below:
+
 ```HTML
 <star-answer-panel click="RC.nextQuestion" answer="question.answer" max-stars="4" content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"></star-answer-panel>
 ```
+
+This code comprises of the following individual parts:
+
+| element/attribute  | meaning |
+| ------------- | ------------- |
+| ```<star-answer-panel>...</star-answer-panel>```  | defines the star answer panel itself  |
+| ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
+| ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
+| ```max-stars="<nr>"``` | the max-stars attribute takes an integer ```<nr>``` that specifies the number of stars in the panel |
+| ```content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"```  | The content attribute takes an object as argument. This object can have 3 entries: <ol><li>heading: Specifies the heading of the panel</li><li>text: specifies the text that is displayed to the participants (i.e. the main content of the panel)</li><li>instructions: specifies the instruction sentence between the text and the input field</li></ol>If one of those entries is not present, it will be considered as empty. |
 
 ### Slider answer panel 
 
 ![Slider answer panel view](https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/sliderAnswerPanelSite.PNG)
 
-![Slider answer panel code](https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/sliderAnswerPanelCode.PNG)
+Slider answer panels are quite similar to star answer panels except that they have a slider rating system instead of a star rating. These sliders enable participants make a more fine granular choice compared to the star rating panels. How that looks like as code is shown below:
 
 ```HTML
 <slider-answer-panel click="RC.nextQuestion" answer="question.answer" content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"></slider-answer-panel>
 ```
 
+This code comprises of the following individual parts:
+
+| element/attribute  | meaning |
+| ------------- | ------------- |
+| ```<slider-answer-panel>...</slider-answer-panel>```  | defines the text answer panel itself  |
+| ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
+| ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
+| ```content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"```  | The content attribute takes an object as argument. This object can have 3 entries: <ol><li>heading: Specifies the heading of the panel</li><li>text: specifies the text that is displayed to the participants (i.e. the main content of the panel)</li><li>instructions: specifies the instruction sentence between the text and the input field</li></ol>If one of those entries is not present, it will be considered as empty. |
 
