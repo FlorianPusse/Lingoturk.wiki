@@ -4,7 +4,7 @@ Templates are a simple way to achieve your goal to design an experiments fronten
 
 ### Text answer panel 
 
-![Text answer panel view](https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/textAnswerPanelSite.PNG)
+![Text answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/textAnswerPanelSite.PNG)
 
 Text answer panels are the most simple but also most common form of answer panels. They consist of some text (in our case a short story) and an input field that is used to type in your answer. In addition to that you can specify some title text (heading) and some short instruction sentence between text and input panel. How that looks like as code is shown below:
 
@@ -23,7 +23,7 @@ This code comprises of the following individual parts:
 
 ### Star answer panel 
 
-![Star answer panel view](https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/starAnswerPanelSite.PNG)
+![Star answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/starAnswerPanelSite.PNG)
 
 Star answer panels are quite similar to text answer panels except that they have a star rating system instead of a text input field. Their main use case is coarse granular rating experiment (e.g. very unlikely/unlikely/likely/very likely). How that looks like as code is shown below:
 
@@ -43,7 +43,7 @@ This code comprises of the following individual parts:
 
 ### Slider answer panel 
 
-![Slider answer panel view](https://e179899149428056ffeeb541181912f4f0603ce3.googledrive.com/host/0B66gWNstWFFHNmFocXFfcVI0MnM/sliderAnswerPanelSite.PNG)
+![Slider answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/sliderAnswerPanelSite.PNG)
 
 Slider answer panels are quite similar to star answer panels except that they have a slider rating system instead of a star rating. These sliders enable participants make a more fine granular choice compared to the star rating panels. How that looks like as code is shown below:
 
