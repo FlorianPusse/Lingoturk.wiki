@@ -9,7 +9,7 @@
   
   - An empty PostgreSQL database. [\[Download PostgreSQL\]](http://www.postgresql.org/download/ "PostgreSQL")
   
-  - A local copy of the `lingoturk` directory
+  - A local copy of the `lingoturk` directory. *Note*: It is recommended to clone this repository instead of downloading the ZIP. This will enable you pull future updates more easily.
  
 
 ### Configuring LingoTurk
@@ -21,7 +21,7 @@
   	- Replace `APPLICATION_SECRET` in the line `application.secret="APPLICATION_SECRET"` by the freshly created ApplicationSecret.
  
    3. Configure database connection:
-   	- Replace `db.default.url="postgres://USERNAME:PASSWORD@URL/DATABASE_NAME?characterEncoding=utf8`" by the corresponding entries for `USERNAME`, `PASSWORD`, `URL` and `DATABASE_NAME`.
+   	- Replace `db.default.url="postgres://USERNAME:PASSWORD@URL/DATABASE_NAME?characterEncoding=utf8`" by the corresponding entries for `USERNAME`, `PASSWORD`, `URL` (i.e. the server your database is running on. In most cases, this will be 'localhost') and `DATABASE_NAME`.
     
    4. (opt.) Configure SSL. An SSL certificate is necessary to run experiments on Amazon Mechanical Turk. It is possible to skip this step for testing purposes. You can find instructions how to configure SSL in Play directly here: [Play Framework SSL Configuration](https://www.playframework.com/documentation/2.3.x/ConfiguringHttps "Play Framework SSL Configuration")
    
