@@ -9,33 +9,56 @@
   
   - An empty PostgreSQL database. [\[Download PostgreSQL\]](http://www.postgresql.org/download/ "PostgreSQL")
   
-  - A local copy of the `lingoturk` directory. *Note*: It is recommended to clone this repository instead of downloading the ZIP. This will enable you pull future updates more easily.
+  - A local copy of the `lingoturk` directory. *Note*: It is recommended to clone this repository instead of downloading the ZIP. This will enable you to pull future updates more easily.
  
 
 ### Configuring LingoTurk
 
-   1. Open the `lingoturk/conf/application.conf` file in any text editor.
+Before you can run LingoTurk for the first time, you will need to configure it. This section explains how to do that. Installation might take a while, since it will have to download quite a lot.
+
+   1. First, open the `lingoturk/conf/application.conf` file in any text editor.
    
-   2. Create a new Application secret. (The Application secret will be used for cryptographic functions. Therefore, it should **never** be shared with others!):
-   	- Open console (inside the `lingoturk` directory) and enter: `activator play-generate-secret`.
-  	- Replace `APPLICATION_SECRET` in the line `application.secret="APPLICATION_SECRET"` by the freshly created ApplicationSecret.
+   2. First, you will need to create an Application secret. (The Application secret will be used for cryptographic functions. Therefore, it should **never** be shared with others!). You can create an Application secret by following these steps:
+      - Open console
+      - navigate to the `Lingoturk/lingoturk` directory
+      - enter: `activator play-generate-secret`.
+      - replace `APPLICATION_SECRET` in the line `application.secret="APPLICATION_SECRET"` by the freshly created ApplicationSecret.
  
-   3. Configure database connection:
-   	- Replace `db.default.url="postgres://USERNAME:PASSWORD@URL/DATABASE_NAME?characterEncoding=utf8`" by the corresponding entries for `USERNAME`, `PASSWORD`, `URL` (i.e. the server your database is running on. In most cases, this will be 'localhost') and `DATABASE_NAME`.
-    
-   4. (opt.) Configure SSL. An SSL certificate is necessary to run experiments on Amazon Mechanical Turk. It is possible to skip this step for testing purposes. You can find instructions how to configure SSL in Play directly here: [Play Framework SSL Configuration](https://www.playframework.com/documentation/2.3.x/ConfiguringHttps "Play Framework SSL Configuration")
-   
+   3. As part of the requirements (see first section of this wiki), you downloaded and installed PostgreSQL. You will now create a database. This is done by following these steps:
+
+       - Search for the application `pgAdmin4` on your computer and open it.
+       - Log in with the password that you entered during the PostgreSQL installation.
+       - In the top left corner, it will say ‘Servers’. Expand this by clicking on the +-sign preceding it. Expand the following node as well.
+       - You will see a heading ‘Databases’. Right-click on this and create a new database.  A new window will open. Choose a name for your database and click on ‘save’.
+   	
+   4. In the previous step, you created a database. In this step, we will configure the database connection. You will need the name of your database for this.
+   - Open the lingoturk/conf/application.conf file in a texteditor if it’s not already open. 
+   - Look for the line db.default.url="postgres://USERNAME:PASSWORD@URL/DATABASE_NAME?characterEncoding=utf8". You are going to replace a few of these words:
+     - Replace the USERNAME in this line with ‘postgres’ (without the apostrophes).
+     - Replace the PASSWORD with the password that you entered during the PostgreSQL installation.
+     - Replace URL with the corresponding URL (i.e. the server your database is running on. In most cases, this will be 'localhost').
+     - Replace the DATABASE_NAME with the name of the database that you created in the previous step. (note: leave the question-mark following DATABASE_NAME)
+    - Save the file.
+
+   5. (opt.) Configure SSL. This following step is only required if you are going to run experiments on Amazon Mechanical Turk. An SSL certificate is necessary to run experiments on Amazon Mechanical Turk. It is possible to skip this step for testing purposes. You can find instructions how to configure SSL in Play directly here: [Play Framework SSL Configuration](https://www.playframework.com/documentation/2.3.x/ConfiguringHttps "Play Framework SSL Configuration")  
    However, I do recommend to use a front end HTTP server. This allows you a more detailed configuration and additional possibilities such as load balancing or redirecting requests to other processes than Play. Detailed configuration examples can be found in the official Play documentation: [Setting up a front end HTTP server](https://playframework.com/documentation/2.3.x/HTTPServer "Setting up a front end HTTP server") 
 
 ### Running LingoTurk
+Once you have configured LingoTurk, you can start running it. Running LingoTurk is fairly easy. To start the server, follow these steps:
 
-   Running LingoTurk is fairly easy. To start the server, follow these steps:
    1. Start a terminal/command line
-   2. Navigate to the local copy of the `lingoturk` directory
-   3. To start start the server in developing mode enter `activator run` and to start the server in production mode, enter `activator start`. In developing mode, "the server will be launched with the auto-reload feature enabled, meaning that for each request Play will check your project and recompile required sources. If needed the application will restart automatically. If there are any compilation errors you will see the result of the compilation directly in your browser." (Source: [Using the Play console](https://www.playframework.com/documentation/2.3.x/PlayConsole "Using the Play console")).
-   
-   	You can specify parameters such as ports as additional arguments, e.g. `activator "run -Dhttps.port=443 -Dhttp.port=80"`. If no port is specified, Play will bind the application to port `9000`.
-   4. Navigate to `PROTOCOL://SERVER_IP:PORT` in your browser. When testing the application locally, without specifying a port on startup, the correct URL would be `http://localhost:9000`.
+   2. Navigate to the local copy of the `LingoTurk/lingoturk` directory
+   3. There are two modes the server can be started in: 
+
+   - Developing mode: The server will automatically load all changes you make to the Lingoturk files and will also display errors directly in the browser. This makes it easier to find potential problems. This mode should only be used for testing purposes.
+   - Production mode:  The server won't automatically load the changes you make until it will be restarted. Also, it won't display detailed error messages in the browser. This should always be used while you're running an experiment, as it prevents participants from seeing things that should only be seen by yourself.
+   4. To start start the server in developing mode enter `activator run` and to start the server in production mode, enter `activator start`. 
+   You can specify parameters such as ports as additional arguments, e.g. `activator "run -Dhttps.port=443 -Dhttp.port=80"`. If no port is specified, Play will bind the application to port `9000`.
+   5. When your terminal/command line says something similar to "(Server started, use Ctrl+D to stop and go back to the console…)", you can open LingoTurk in your browser:
+
+    Navigate to `http://localhost:9000` in case you’re testing the application locally, without specifying a port on startup. Otherwise the format is `PROTOCOL://SERVER_IP:PORT `
+
+This should open the LingoTurk interface. Go to the next section for the initial LingoTurk setup.
    
 ### Initial LingoTurk setup
 
