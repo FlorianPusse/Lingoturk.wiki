@@ -1,7 +1,7 @@
 Creating new experiment types is one of the most common tasks for an experimenter. Using a simple example (i.e. a story completion experiment), we'll explain how this task can be achieved easily.
 
 <ol>
-<li>After clicking on "Create experiment" (on the landing page) you'll see an overview page that lists all currently existing experiment types. To create a new experiment type, click on the grey "Create a new experiment type" tile.
+<li>After clicking on "Create experiment" (on the landing page) you'll see an overview page that lists all currently existing experiment types. If you wish to use an existing template, you can go straight to [instantiating your experiment] (https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment) If you wish to create a new experiment type, click on the grey "Create a new experiment type" tile.
 
 <p align="center">
 <img src="https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/createExperimentOverview.PNG" width="900">
