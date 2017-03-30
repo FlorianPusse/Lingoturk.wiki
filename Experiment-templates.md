@@ -15,7 +15,7 @@ Templates that are available at the moment:
 * _SentenceCompletion_: participants are asked to read a sentence and complete it.
 * _StoryCompletion_: participants are asked to read a story and complete it with two sentences.
 
-Now let's move on to different types of 'answers' that LingoTurk supports, e.g. an answer panel or a text box. We're going to describe how you can design experiments using these answer types.
+Now let's move on to different types of 'answers' that LingoTurk supports, e.g. a text answer panel or a slider answer panel. We're going to describe how you can design experiments using these answer types.
 
 ### Text answer panel 
 
