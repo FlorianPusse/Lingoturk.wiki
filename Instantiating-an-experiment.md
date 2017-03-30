@@ -1,4 +1,4 @@
-(Page still in progress)
+(Page still under construction)
 
 When you wish to make use of an existing experiment template, all you need to do is **instantiate** the experiment. This is done by following the steps outlined below. If you want to learn more about the existing templates, first have a look at the [experiment templates] (https://github.com/FlorianPusse/Lingoturk/wiki/Experiment-templates) page.
 
