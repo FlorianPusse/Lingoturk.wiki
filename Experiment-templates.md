@@ -21,7 +21,7 @@ Now let's move on to different types of 'answers' that LingoTurk supports, e.g. 
 
 ![Text answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/textAnswerPanelSite.PNG)
 
-Text answer panels are the most simple but also most common form of answer panels. They consist of some text (in our case a short story) and an input field that is used to type in your answer. In addition to that you can specify some title text (heading) and some short instruction sentence between text and input panel. How that looks like as code is shown below:
+Text answer panels are the most simple but also most common form of answer panels. They consist of some text (in our case a short story) and an input field that is used to type in your answer. In addition to that, you can specify a title text (heading) and a short instruction sentence between the text and the input panel. What that looks like as code is shown below:
 
 ```HTML
 <text-answer-panel click="RC.nextQuestion" answer="question.answer" content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"></text-answer-panel>
@@ -40,7 +40,7 @@ This code comprises of the following individual parts:
 
 ![Star answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/starAnswerPanelSite.PNG)
 
-Star answer panels are quite similar to text answer panels except that they have a star rating system instead of a text input field. Their main use case is coarse granular rating experiment (e.g. very unlikely/unlikely/likely/very likely). How that looks like as code is shown below:
+Star answer panels are quite similar to text answer panels except that they have a star rating system instead of a text input field. Their main use case is coarse-grained rating experiment (e.g. very unlikely/unlikely/likely/very likely). What that looks like as code is shown below:
 
 ```HTML
 <star-answer-panel click="RC.nextQuestion" answer="question.answer" max-stars="4" content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"></star-answer-panel>
@@ -60,7 +60,7 @@ This code comprises of the following individual parts:
 
 ![Slider answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/sliderAnswerPanelSite.PNG)
 
-Slider answer panels are quite similar to star answer panels except that they have a slider rating system instead of a star rating. These sliders enable participants make a more fine granular choice compared to the star rating panels. How that looks like as code is shown below:
+Slider answer panels are quite similar to star answer panels except that they have a slider rating system instead of a star rating. These sliders enable participants make a more fine-grained choice compared to the star rating panels. What that looks like as code is shown below:
 
 ```HTML
 <slider-answer-panel click="RC.nextQuestion" answer="question.answer" content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"></slider-answer-panel>
