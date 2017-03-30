@@ -72,15 +72,13 @@ This should open the LingoTurk interface. Go to the next section for the initial
 ### Using LingoTurk
 
    1. Click `Create experiment`. You now have the option to either:
-+ Use one of the existing experiment type to instantiate an experiment.
-+ Create a new experiment type: This case will be considered here: [Creating a new experiment type](https://github.com/FlorianPusse/Lingoturk/wiki/Creating-a-new-experiment-type)
-   2. Click `Manage experiments`. You will be able to: 
++ Use one of the existing experiment types to instantiate an experiment: This will be described here: [Instantiating an experiment](https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment)
++ Create a new experiment type: This case will be described here: [Creating a new experiment type](https://github.com/FlorianPusse/Lingoturk/wiki/Creating-a-new-experiment-type)
+
+Using the instructions on these pages, you will be able to 
 + publish
 + modify
 + view
-+ or delete
-       
-  an instantiated experiment or to download results.
-   3.  ...
-   
-tba.
++ or delete 
+
+an instantiated experiment or to download results.
