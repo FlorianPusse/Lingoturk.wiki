@@ -20,3 +20,4 @@ Now we will move on to describing how you can instantiate an existing template.
 1. Go to the tile of the type of experiment that you want to run. Click on the copy sign (sign = two pages next to an X) to copy the experiment type.
 2. Give your new experiment a name.
 3. 
+tba.
