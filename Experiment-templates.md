@@ -1,6 +1,6 @@
 (Page still under construction)
 
-Templates are a simple way to achieve your goal to design an experiment's front end. These templates are a collection of common use cases for experiments such as simple text panels or star rating panels. First, we present a list of currently existing templates. After this list, you will find instructions on how you can use/adapt these templates for your experiment. 
+Templates are a simple way to achieve your goal to design an experiment's front end. The templates that are available in LingoTurk are a collection of common use cases for experiments such as simple text panels or star rating panels. First, we present a list of currently existing templates. After this list, you will find instructions on how you can use/adapt these templates for your experiment. 
 
 Templates that are available at the moment:
 
