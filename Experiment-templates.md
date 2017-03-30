@@ -1,8 +1,8 @@
-# **This article is still under construction.**
+(Page still under construction)
 
-Templates are a simple way to achieve your goal to design an experiments frontend. These templates are a collection of common use cases for experiments such as simple text panels or star rating panels. First, we present a list of currently existing templates. After this list, you will find instructions on how you can use/adapt these templates for your experiment. 
+Templates are a simple way to achieve your goal to design an experiment's front end. These templates are a collection of common use cases for experiments such as simple text panels or star rating panels. First, we present a list of currently existing templates. After this list, you will find instructions on how you can use/adapt these templates for your experiment. 
 
-First, we'll describe which types of templates are available at the moment.
+Templates that are available at the moment:
 
 * _DiscourseConnectives_: participants are asked to read a text and drag and drop connectives relating to the text into three boxes: 'not relevant', 'valid connective', 'can't decide'.
 * _NewDiscourseConnectives_: participants are asked to drag and drop a connective into a box between sentences.
@@ -15,6 +15,7 @@ First, we'll describe which types of templates are available at the moment.
 * _SentenceCompletion_: participants are asked to read a sentence and complete it.
 * _StoryCompletion_: participants are asked to read a story and complete it with two sentences.
 
+Now let's move on to different types of 'answers' that LingoTurk supports, e.g. an answer panel or a text box. We're going to describe how you can design experiments using these answer types.
 
 ### Text answer panel 
 
@@ -73,4 +74,3 @@ This code comprises of the following individual parts:
 | ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
 | ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
 | ```content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"```  | The content attribute takes an object as argument. This object can have 3 entries: <ol><li>heading: Specifies the heading of the panel</li><li>text: specifies the text that is displayed to the participants (i.e. the main content of the panel)</li><li>instructions: specifies the instruction sentence between the text and the input field</li></ol>If one of those entries is not present, it will be considered as empty. |
-
