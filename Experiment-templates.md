@@ -130,6 +130,6 @@ This code comprises of the following individual parts:
 |```context2="question.context2"```|**opt.** some context for the second sentence. It will be displayed in light gray to indicate it's less important than the second sentence.|
 |```connectives="[...]"```|A comma separated list of possible connectives.|
 |```randomize-connectives="[...]"```|**opt.** Can be either true or false. If set to true, the connectives will be randomized. (Set to false by default)|
-|```instructions1="[...]"```|**opt.** The instructive sentence that will be shown if not connective has been chosen yet. If not presenet, a default message will be displayed ** |
-|```instructions2="[...]"```|**opt.** The instructive sentence that will be shown if the participant wants to choose a second connective. If not present, a default message will be displayed ** |
-|```box-title="[...]"```|**opt.** The title of the box that contains the connectives. If not present, a default message will be displayed ** |
+|```instructions1="[...]"```|**opt.** The instructive sentence that will be shown if not connective has been chosen yet. If not presenet, a default message will be displayed |
+|```instructions2="[...]"```|**opt.** The instructive sentence that will be shown if the participant wants to choose a second connective. If not present, a default message will be displayed |
+|```box-title="[...]"```|**opt.** The title of the box that contains the connectives. If not present, a default message will be displayed |
