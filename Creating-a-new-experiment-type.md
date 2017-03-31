@@ -35,16 +35,19 @@ Here are the basic steps you need to follow:
 There's still more to do in designing your experiment.  In this section, we describe what to expect once you've generated the new experiment type.  In a nutshell, you've created an empty experiment template with no user interface.  Here we describe where to go to make your custom user interface.
 
 <ol>
-<li> Now you've successfully created your new experiment type. That means LingoTurk creates some things internally that should correspond to the information you entered before. At this point, LingoTurk adds your new experiment type to the overview page and you are able to instantiate your new experiment type as described here: <a href="https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment">Instantiating an experiment</a></li>
-<li>When you view the instantiated experiment you will see something similar to the image below: 
+<li> Now you've successfully created your new experiment type. That means LingoTurk creates a ''template'' that corresponds to the information you entered before. So LingoTurk has added your new experiment type to the overview page and you are able to instantiate your new experiment type as described here: <a href="https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment">Instantiating an experiment</a></li>
+
+<li>Once you've instantiated your experiment, you can view it by going to ''Manage existing experiments'' and clicking on the eye next to your experiment name. When you view the instantiated experiment you will see the instructions that you entered. Click ''Next". You will be asked to enter your workerID. Fill in something random (e.g., ''x'') and click on ''Next''. Then you will see something similar to the image below: 
 
 <p align="center">
 <img src="https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/generatedExperiment.PNG" width="900">
 </p>
 
-As you can see, the data you specified when instantiating the experiment is loaded and displayed in a "raw" way automatically when the experiment page is viewed. (On the picture you see a javascript object that contains the data of a single item. Remember the variables we picked when creating the experiment type? Here they are.) The next step is to specify which parts of the data should be displayed to the participants and what they have to do in order to complete the experiment. This needs to be done by changing the automatically generated code at <code>lingoturk/app/views/ExperimentRendering/<experimentName>YourExperiment/<experimentName>YourExperiment_render.scala.html</code>. (<strong>Note:</strong> We are aware that the need of looking these files up and changing them directly is not optimal. We plan to implement an interface that supports you while doing so) 
+As you can see, the data that you specified when instantiating the experiment (your story, the itemID) is loaded and automatically displayed in a "raw" way. (On the picture you see a javascript object that contains the data of a single item. Remember the variables we picked when creating the experiment type? Here they are.) 
 
-Open the file in any text editor. This file contains code that is responsible for loading your experimental materials, submitting them back to the LingoTurk server, and also for the content displayed to the participants. The relevant part thereby is marked with <code>@**</code> and <code>**@</code> comments:
+The next step is to specify which parts of the data should be displayed to the participants and what they have to do in order to complete the experiment. This needs to be done by changing the automatically generated code in the following file: <code>lingoturk/app/views/ExperimentRendering/<experimentName>YourExperiment/<experimentName>YourExperiment_render.scala.html</code>. (<strong>Note:</strong> We are aware that the need of looking these files up and changing them directly is not optimal. We plan to implement an interface that supports you while doing so) 
+
+Open the file in any text editor. This file contains code that is responsible for loading your experimental materials, submitting them back to the LingoTurk server, and also for the content displayed to the participants. The relevant parts in the file are marked by <code>@**</code> and <code>**@</code> comments:
 
 <p align="center">
 <img src="https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/fillYourCode.PNG" width="900">
