@@ -1,7 +1,7 @@
 Creating new experiment types is one of the most common tasks for an experimenter. Using a simple example (i.e. a story completion experiment), we'll explain how this task can be achieved easily. For users who are new to LingoTurk, we recommend to first follow these steps to create the story completion experiment, before creating the proper experiment type needed for your own experiment.
 
 <ol>
-<li>After clicking on "Create experiment" (on the landing page) you'll see an overview page that lists all currently existing experiment types. If you wish to use an existing template, you can go straight to [instantiating your experiment] (https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment) If you wish to create a new experiment type, click on the grey "Create a new experiment type" tile.
+<li>After clicking on "Create experiment" (on the landing page) you'll see an overview page that lists all currently existing experiment types. If you wish to use an existing template, you can go straight to [instantiating your experiment](https://github.com/FlorianPusse/Lingoturk/wiki/Instantiating-an-experiment) If you wish to create a new experiment type, click on the "Create a new experiment type" tile.
 
 <p align="center">
 <img src="https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/createExperimentOverview.PNG" width="900">
@@ -24,7 +24,7 @@ Here are the basic steps you need to follow:
 
 <li> The final step in experiment creation is specifying your experimental materials, i.e. the information you need to store in the database. Possible things that you might want to store include itemID, condition, itemText, comprehensionQuestion, etc. Some of these will be displayed to the participant (itemText, comprehensionQuestion), others will be hidden from the participant but stored in the database (itemID, condition). For our example, we have a string that represents the story that should be completed. Additionally, we want to store another string that contains some type information.</li>
 
-<li> After completing this page, we can press the "Submit" button to store our experiment. If you get redirected to a red page that says ''apply this script now'', click ''yes''.</li>
+<li> After completing this page, we can press the "Submit" button to store our experiment. If you get redirected to a red page that has a button saying ''apply this script now'', click on this button.</li>
 </ol>
 
 </li>
