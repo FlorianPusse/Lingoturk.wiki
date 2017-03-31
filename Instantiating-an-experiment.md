@@ -23,6 +23,6 @@ To work on your newly created experiment, go to ''Manage existing experiments'' 
 * A downward facing arrow: download results (when you are done with running the experiment and have collected all your data)
 
 If you copied an existing template, you can view your experiment to see if anything needs to be changed.
-If you created a new experiment template and then instantiated it, you will need to further design it. More information on that can be found [here](https://github.com/FlorianPusse/Lingoturk/wiki/Creating-a-new-experiment-type).
+If you created a new experiment template and then instantiated it, you will need to further design it. More information on that can be found on the [creating a new experiment](https://github.com/FlorianPusse/Lingoturk/wiki/Creating-a-new-experiment-type) page.
 
 tba.
