@@ -12,7 +12,7 @@ Now we will move on to describing how you can instantiate a template.
 2. Give your new experiment a name and a description.
 3. Click on ''Instructions'' (middle of the page, top of the box) and enter your instructions.
 4. Click on ''Experimental materials'' (middle of the page, top of the box). Now you will need to upload a csv-file that contains your items and any other relevant information (e.g., itemIDs, condition). Indicate what the separator in your cvs-file is. (For more info on what a csv-file is, [click here](http://www.computerhope.com/issues/ch001356.htm))
-5. Once your file is loaded into LingoTurk, you will need to assign values to your relevant columns. Example: go to the column containing your item, and click on the drop down menu saying ''--select field---''. Select the appropriate value (e.g., story). Do this for all columns that you want the database to store (examples are itemId, condition, depending on the context).
+5. Once your file is loaded into LingoTurk, you will need to assign values to your relevant columns. Example: go to the column containing your item, and click on the drop down menu saying ''--select field---''. Select the appropriate value (e.g., story). Do this for all columns that you want the database to store (examples are itemID and condition, depending on the details of your experiment).
 6. When you are done, scroll down and click on ''Save in Database'' and then ''OK''. This will create your experiment. You will be redirected to the homepage.
 
 To work on your newly created experiment, go to ''Manage existing experiments'' and find the experiment that you just created. On the right of this bar, there are 5 symbols:
