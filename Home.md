@@ -15,24 +15,23 @@
 ### Configuring LingoTurk
 
 Before you can run LingoTurk for the first time, you will need to configure it. This section explains how to do that. Installation might take a while, since it will have to download quite a lot.
-
-   1. First, open the `lingoturk/conf/application.conf` file in any text editor.
    
-   2. First, you will need to create an Application secret. (The Application secret will be used for cryptographic functions. Therefore, it should **never** be shared with others!). You can create an Application secret by following these steps:
+   1. First, you will need to create an Application secret. (The Application secret will be used for cryptographic functions. Therefore, it should **never** be shared with others!). You can create an Application secret by following these steps:
       - Open console
       - navigate to the `Lingoturk/lingoturk` directory
       - enter: `activator play-generate-secret`.
+      - Open the lingoturk/conf/application.conf file in any text editor. 
       - replace `APPLICATION_SECRET` in the line `application.secret="APPLICATION_SECRET"` by the freshly created ApplicationSecret.
  
-   3. As part of the requirements (see first section of this wiki), you downloaded and installed PostgreSQL. You will now create a database. This is done by following these steps:
+   2. As part of the requirements (see first section of this wiki), you downloaded and installed PostgreSQL. You will now create a database. This is done by following these steps:
 
        - Search for the application `pgAdmin4` on your computer and open it.
        - Log in with the password that you entered during the PostgreSQL installation.
        - In the top left corner, it will say ‘Servers’. Expand this by clicking on the +-sign preceding it. Expand the following node as well.
        - You will see a heading ‘Databases’. Right-click on this and create a new database.  A new window will open. Choose a name for your database and click on ‘save’.
    	
-   4. In the previous step, you created a database. In this step, we will configure the database connection. You will need the name of your database for this.
-   - Open the lingoturk/conf/application.conf file in a texteditor if it’s not already open. 
+   3. In the previous step, you created a database. In this step, we will configure the database connection. You will need the name of your database for this.
+   - Open the lingoturk/conf/application.conf file in any text editor. 
    - Look for the line db.default.url="postgres://USERNAME:PASSWORD@URL/DATABASE_NAME?characterEncoding=utf8". You are going to replace a few of these words:
      - Replace the USERNAME in this line with ‘postgres’ (without the apostrophes).
      - Replace the PASSWORD with the password that you entered during the PostgreSQL installation.
@@ -40,7 +39,7 @@ Before you can run LingoTurk for the first time, you will need to configure it. 
      - Replace the DATABASE_NAME with the name of the database that you created in the previous step. (note: leave the question-mark following DATABASE_NAME)
     - Save the file.
 
-   5. (opt.) Configure SSL. This following step is only required if you are going to run experiments on Amazon Mechanical Turk. An SSL certificate is necessary to run experiments on Amazon Mechanical Turk. It is possible to skip this step for testing purposes. You can find instructions how to configure SSL in Play directly here: [Play Framework SSL Configuration](https://www.playframework.com/documentation/2.3.x/ConfiguringHttps "Play Framework SSL Configuration")  
+   4. (opt.) Configure SSL. This following step is only required if you are going to run experiments on Amazon Mechanical Turk. An SSL certificate is necessary to run experiments on Amazon Mechanical Turk. It is possible to skip this step for testing purposes. You can find instructions how to configure SSL in Play directly here: [Play Framework SSL Configuration](https://www.playframework.com/documentation/2.3.x/ConfiguringHttps "Play Framework SSL Configuration")  
    However, I do recommend to use a front end HTTP server. This allows you a more detailed configuration and additional possibilities such as load balancing or redirecting requests to other processes than Play. Detailed configuration examples can be found in the official Play documentation: [Setting up a front end HTTP server](https://playframework.com/documentation/2.3.x/HTTPServer "Setting up a front end HTTP server") 
 
 ### Running LingoTurk
