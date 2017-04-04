@@ -67,8 +67,11 @@ Since our main goal is to design a story completion experiment, we have to provi
 <p align="center">
 <img src="https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/storyCompletionCode.PNG" width="900">
 </p>
-Thus we add a simple <code>input</code>-element to our code. While the class <code>form-control</code> is just used for a prettier appearance, the <code>ng-model="question.answer"</code> attribute is much more meaningful. It takes care of tracking the user's results by storing them in the <code>answer</code> field of the <code>question</code> variable. Values in the <code>answer</code>-field will be sent back automatically to the server later on, which is why you should always store them there, unless you have some more advanced needs that require manual configuration. 
-
+Thus we add a simple <code>input</code>-element to our code. Let's first take a look at what elements there are in the code. 
+Look for this line in the script:
+<code><textarea class="form-control textInput" ng-model="question.answer"></textarea></code>
+The class <code>form-control</code> is used for a prettier appearance. We have already set the default of this class, so you will not need to change this.
+The <code>ng-model="question.answer"</code> attribute is much more meaningful. It takes care of tracking the user's results by storing them in the <code>answer</code> field of the <code>question</code> variable. Values in the <code>answer</code>-field will be sent back automatically to the server later on, which is why you should always store them there (unless you have some more advanced needs that require manual configuration). 
 
 <br/>
 <strong>Note:</strong> <code>answer</code>-field values can also be of array or object type.
@@ -81,7 +84,7 @@ Putting all that together, we get the following experiment:
 </p>
 </li>
 <li>
-In case we want to extract specific variables from our participants' answers, for instance condition or item number, we edit the automatically created file <code>resultsQuery.sql</code> in <code>lingoturk/app/models/Questions/YourExperiment/</code>. In our case, we may be not only interested in our participants' answers but also in the correspondent values of <code>story</code> and <code>type</code> (cf. step 2). To do so we change the content of resultsQuery.sql from <br/> <code>SELECT * FROM DEMOStoryCompletionResults</code> <br/> to <br/>
+In case we want to extract specific variables from our participants' answers, for instance condition or item number, we edit the automatically created file <code>resultsQuery.sql</code> in <code>lingoturk/app/models/Questions/YourExperiment/</code>. In our case, we are not only interested in our participants' answers but also in the corresponding values of <code>story</code> and <code>type</code> (cf. step 2). To do so we change the content of resultsQuery.sql from <br/> <code>SELECT * FROM DEMOStoryCompletionResults</code> <br/> to <br/>
 <code>SELECT DEMOStoryCompletionResults.*,DEMOStoryCompletion_story, DEMOStoryCompletion_type FROM DEMOStoryCompletionResults
 JOIN Questions 
 USING (QuestionId)
