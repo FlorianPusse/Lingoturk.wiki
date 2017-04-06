@@ -27,12 +27,11 @@ Now let's move on to different types of 'answers' that LingoTurk supports, e.g. 
 Text answer panels are the most simple but also most common form of answer panels. They consist of some text (in our case a short story) and an input field that is used to type in your answer. In addition to that, you can specify a title text (heading) and a short instruction sentence between the text and the input panel. What that looks like as code is shown below:
 
 ```HTML
-<text-answer-panel 
-  click="RC.nextQuestion" 
-  answer="question.answer" 
-  content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"
+<text-answer 
+  answer = "question.answer" 
+  restrict-answer="^[A-Za-z ]{5,}$"
 >
-</text-answer-panel>
+</text-answer>
 ```
 
 This code comprises of the following individual parts:
@@ -40,9 +39,8 @@ This code comprises of the following individual parts:
 | element/attribute  | meaning |
 | ------------- | ------------- |
 | ```<text-answer-panel>...</text-answer-panel>```  | defines the text answer panel itself  |
-| ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
 | ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
-| ```content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"```  | The content attribute takes an object as argument. This object can have 3 entries: <ol><li>heading: Specifies the heading of the panel</li><li>instructions: specifies the instruction sentence between the text and the input field</li><li>text: specifies the text that is displayed to the participants (i.e. the main content of the panel)</li></ol>If one of those entries is not present, it will be considered to be empty. |
+| ```restrict-answer=<exp>```  | **opt.** The user's input will be checked against the regular expression specified by ```<exp>```. The ```question.answer``` will be set to ```""``` if the answer does not match the expression. This can be used to verify participants input before they progress, e.g. ```^[A-Za-z ]{5,}$``` (taken from the example above) enforces that the input consists only of alphabetic characters or spaces and is at least 5 chars long.|
 
 ### Star answer panel 
 
@@ -51,13 +49,11 @@ This code comprises of the following individual parts:
 Star answer panels are quite similar to text answer panels except that they have a star rating system instead of a text input field. Their main use case is coarse-grained rating experiment (e.g. very unlikely/unlikely/likely/very likely). What that looks like as code is shown below:
 
 ```HTML
-<star-answer-panel 
-  click="RC.nextQuestion" 
-  answer="question.answer" 
-  max-stars="4" 
-  content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"
+<star-answer 
+  answer = "question.answer" 
+  max-stars="4"
 >
-</star-answer-panel>
+</star-answer>
 ```
 
 This code comprises of the following individual parts:
@@ -65,10 +61,8 @@ This code comprises of the following individual parts:
 | element/attribute  | meaning |
 | ------------- | ------------- |
 | ```<star-answer-panel>...</star-answer-panel>```  | defines the star answer panel itself  |
-| ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
 | ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
 | ```max-stars="<nr>"``` | the max-stars attribute takes an integer ```<nr>``` that specifies the number of stars in the panel |
-| ```content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"```  | The content attribute takes an object as argument. This object can have 3 entries: <ol><li>heading: Specifies the heading of the panel</li><li>instructions: specifies the instruction sentence between the text and the input field</li><li>text: specifies the text that is displayed to the participants (i.e. the main content of the panel)</li></ol>If one of those entries is not present, it will be considered as empty. |
 
 ### Slider answer panel 
 
@@ -77,12 +71,10 @@ This code comprises of the following individual parts:
 Slider answer panels are quite similar to star answer panels except that they have a slider rating system instead of a star rating. These sliders enable participants make a more fine-grained choice compared to the star rating panels. What that looks like as code is shown below:
 
 ```HTML
-<slider-answer-panel 
-  click="RC.nextQuestion" 
-  answer="question.answer" 
-  content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"
+<slider-answer 
+  answer = "question.answer"
 >
-</slider-answer-panel>
+</slider-answer>
 ```
 
 This code comprises of the following individual parts:
@@ -90,10 +82,7 @@ This code comprises of the following individual parts:
 | element/attribute  | meaning |
 | ------------- | ------------- |
 | ```<slider-answer-panel>...</slider-answer-panel>```  | defines the text answer panel itself  |
-| ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
 | ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
-| ```content="{heading : 'HEADING HERE', instructions: 'INSTRUCTIONS HERE', text: question.story}"```  | The content attribute takes an object as argument. This object can have 3 entries: <ol><li>heading: Specifies the heading of the panel</li><li>instructions: specifies the instruction sentence between the text and the input field</li><li>text: specifies the text that is displayed to the participants (i.e. the main content of the panel)</li></ol>If one of those entries is not present, it will be considered as empty. |
-
 
 ### Drag and Drop template
 
@@ -124,12 +113,59 @@ This code comprises of the following individual parts:
 | ```<drag-and-drop>...</drag-and-drop>```  | defines the text answer panel itself  |
 | ```click="RC.nextQuestion"```  | The click attribute takes a function as an argument. That function is called when a participant completed a question. You should always copy that attribute as it is here. |
 | ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
-|```context1="question.context1"```|**opt.** some context for the first sentence. It will be displayed in light gray to indicate it's less important than the first sentence.|
-|```sentence1="question.sentence1"```|The first sentence. It will be displayed before the empty slot.|
-|```sentence2="question.sentence2"```|The second sentence. It will be dispalyed after the empty slot.|
-|```context2="question.context2"```|**opt.** some context for the second sentence. It will be displayed in light gray to indicate it's less important than the second sentence.|
+|```context1="<context1>"```|**opt.** some context for the first sentence. It will be displayed in light gray to indicate it's less important than the first sentence.|
+|```sentence1="<sentence1>"```|The first sentence. It will be displayed before the empty slot.|
+|```sentence2="<sentence2>"```|The second sentence. It will be dispalyed after the empty slot.|
+|```context2="<context2>"```|**opt.** some context for the second sentence. It will be displayed in light gray to indicate it's less important than the second sentence.|
 |```connectives="[...]"```|A comma separated list of possible connectives.|
 |```randomize-connectives="[...]"```|**opt.** Can be either true or false. If set to true, the connectives will be randomized. (Set to false by default)|
 |```instructions1="[...]"```|**opt.** The instructive sentence that will be shown if not connective has been chosen yet. If not presenet, a default message will be displayed |
 |```instructions2="[...]"```|**opt.** The instructive sentence that will be shown if the participant wants to choose a second connective. If not present, a default message will be displayed |
 |```box-title="[...]"```|**opt.** The title of the box that contains the connectives. If not present, a default message will be displayed |
+
+### Checkbox answer
+
+![checkbox answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/checkboxAnswerPanelSite.PNG)
+
+The checkbox answer template allows you to create a list of checkboxes by providing a list of answer possibilites. The user can tick as many answers as s/he wants. The answer variable will store that information for each possibility. What that looks like as code is shown below:
+
+```HTML
+<checkbox-answer 
+  options="[
+    'The three strongest retail markets are all located in Texas.',
+    'Employement in Texas grew a relatively strong 1%'
+  ]"
+  answer = "question.answer" 
+>
+</checkbox-answer>
+```
+
+This code comprises of the following individual parts:
+
+| element/attribute  | meaning |
+| ------------- | ------------- |
+| ```<radio-answer>...</radio-answer>```  | defines the radio answer panel itself  |
+| ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
+| ```options="<list>"```  | The list of different choices that are shown. ```<list>``` is an array of strings. (i.e. the list is surrounded by brackets, divided by commas and each individual list item is surrounded by ```'```.)
+
+### Radio answer
+
+![Radio answer panel view](https://github.com/FlorianPusse/Lingoturk/blob/master/docs/images/wiki/radioAnswerPanelSite.PNG)
+
+The radio answer template allows you to create a radio button group. The participant can choose only one of the given options. What that looks like as code is shown below:
+
+```HTML
+<radio-answer
+  options="['Arizona','Texas','Oregon']"
+  answer = "question.answer" 
+>
+</radio-answer>
+```
+This code comprises of the following individual parts:
+
+| element/attribute  | meaning |
+| ------------- | ------------- |
+| ```<radio-answer>...</radio-answer>```  | defines the radio answer panel itself  |
+| ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
+| ```options="<list>"```  | The list of different choices that are shown. ```<list>``` is an array of strings. (i.e. the list is surrounded by brackets, divided by commas and each individual list item is surrounded by ```'```.)
+| ```inline="true"```  | **opt.** If present, the choices will be aligned horizontally instead of vertically.
