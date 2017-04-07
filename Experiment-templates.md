@@ -1,21 +1,6 @@
 (Page still under construction)
 
-Templates are a simple way to achieve your goal to design an experiment's front end. The templates that are available in LingoTurk are a collection of common use cases for experiments such as simple text panels or star rating panels. First, we present a list of currently existing templates. After this list, you will find instructions on how you can use/adapt these templates for your experiment. 
-
-Templates that are available at the moment:
-
-* _DiscourseConnectives_: participants are asked to read a text and drag and drop connectives relating to the text into three boxes: 'not relevant', 'valid connective', 'can't decide'.
-* _NewDiscourseConnectives_: participants are asked to drag and drop a connective into a box between sentences.
-* _ElicitingParaphrases_: participants are asked to rewrite a text in their own words in a box that's presented below the text.
-* _LinkingV1_: participants are asked to link text in boxes on the left to text in boxes on the right.
-* _LinkingV2_: participants are asked to link text in boxes on the left to text in boxes on the right.
-* _PictureNaming_: participants are asked to read text and look at a picture, and then describe that picture.
-* _Plausibility_: participants are asked to rate the plausibility of a text on a scale of 1 to 5.
-* _Rephrasing_: participants are asked to read a text and then determine whether a paraphrase of that text is accurate (yes/no question).
-* _SentenceCompletion_: participants are asked to read a sentence and complete it.
-* _StoryCompletion_: participants are asked to read a story and complete it with two sentences.
-
-Now let's move on to different types of 'answers' that LingoTurk supports, e.g. a text answer panel or a slider answer panel. We're going to describe what these answer types look like and how you can modify them (e.g., fill in an instruction or the relevant question that you want to ask your participants). If you want to use any of these answer types, you can copy the code that is provided for every type, and insert it in this file:
+Templates are a simple way to achieve your goal to design an experiment's front end. These templates enable you to aquire different types of 'answers' without having to write the code yourself, e.g. a text answer panel or a slider answer panel. We're going to describe what these answer types look like and how you can use them (e.g., fill in an instruction or the relevant question that you want to ask your participants). If you want to use any of these answer types, you can copy the code that is provided for every type, and insert it in this file:
 > lingoturk/app/views/ExperimentRendering/YourExperiment/YourExperiment_render.scala.htm
 
 **(tba.)**
