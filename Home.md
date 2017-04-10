@@ -20,13 +20,13 @@ Before you can run LingoTurk for the first time, you will need to configure it. 
       - Open console
       - navigate to the `Lingoturk/lingoturk` directory
       - enter: `activator play-generate-secret`.
-      - Open the lingoturk/conf/application.conf file in any text editor. 
+      - Open the Lingoturk/lingoturk/conf/application.conf file in any text editor. 
       - replace `APPLICATION_SECRET` in the line `application.secret="APPLICATION_SECRET"` by the freshly created ApplicationSecret.
  
    2. As part of the requirements (see first section of this wiki), you downloaded and installed PostgreSQL. You will now create a database. This is done by following these steps:
 
        - Search for the application `pgAdmin4` on your computer and open it.
-       - Log in with the password that you entered during the PostgreSQL installation.
+       - When prompted for a password, log in with the password that you entered during the PostgreSQL installation.
        - In the top left corner, it will say ‘Servers’. Expand this by clicking on the +-sign preceding it. Expand the following node as well.
        - You will see a heading ‘Databases’. Right-click on this and create a new database.  A new window will open. Choose a name for your database and click on ‘save’.
    	
