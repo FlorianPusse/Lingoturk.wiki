@@ -132,6 +132,7 @@ This code comprises of the following individual parts:
 | ```<radio-answer>...</radio-answer>```  | defines the radio answer panel itself  |
 | ```answer="question.answer"```  | The answer attribute takes a variable as argument. The participant's answer is stored automatically in that answer. You should copy that attribute as it is here if you don't need a more advanced experiment setup. |
 | ```options="<list>"```  | The list of different choices that are shown. ```<list>``` is an array of strings. (i.e. the list is surrounded by brackets, divided by commas and each individual list item is surrounded by ```'```.)
+| ```add-none="true"```  | **opt.** Adds a "none" checkbox which can be used if none of the other options fit but the user should be forced to check something (all other options will be disabled)
 
 ### Radio answer
 
