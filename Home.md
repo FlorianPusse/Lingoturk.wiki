@@ -64,7 +64,7 @@ This should open the LingoTurk interface. Go to the next section for the initial
 
    1. Log in to Lingoturk. The default password is `admin`. You should change this password immediately.
    2. Click on the `Settings` button. 
-   3. Enter your `Access key` and your `Secret Key`.
+   3. Enter your `Access key` and your `Secret Key` if you plan to run experiments on MTurk (not necessary for Prolific).
    4. Change the `URL` to the URL that can be used to access the LingoTurk server.
    5. Change the LingoTurk `password`.
    6. Click `Apply changes`.
