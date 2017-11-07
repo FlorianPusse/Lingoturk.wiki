@@ -14,3 +14,4 @@
 - Requirements, as defined in [Mechanical Turk documentation](http://docs.aws.amazon.com/AWSMechTurk/latest/AWSMturkAPI/ApiReference_QualificationRequirementDataStructureArticle.html), can now be easily set when an experiment is published. There is no need to code yourselve anymore.
 - Foundations for multi user management have been laid. It's not possible to register multiple users yet, but that will come soon. Thus, authorization is now handled by Deadbold instead.
 - A few new experiment types have been added.
+- Removed the Linking experiments for now as they are too different from the rest and are not compatible with the changes. They need further updates.
