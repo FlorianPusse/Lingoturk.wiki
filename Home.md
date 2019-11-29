@@ -15,9 +15,9 @@ Before you can run LingoTurk for the first time, you will need to configure it. 
    
    1. First, you will need to create an Application secret. (The Application secret will be used for cryptographic functions. Therefore, it should **never** be shared with others!). You can create an Application secret by following these steps:
       - Open console
-      - navigate to the `Lingoturk/lingoturk` directory
+      - navigate to the `lingoturk` directory inside your Lingoturk repository
       - enter: `./sbt playGenerateSecret`.
-      - Open the Lingoturk/lingoturk/conf/application.conf file in any text editor. 
+      - Open the `lingoturk/conf/application.conf` file in any text editor. 
       - replace `APPLICATION_SECRET` in the line `play.http.secret.key="APPLICATION_SECRET"` by the freshly created ApplicationSecret.
  
    2. As part of the requirements (see first section of this wiki), you downloaded and installed PostgreSQL. You will now create a database. This is done by following these steps:
@@ -28,7 +28,7 @@ Before you can run LingoTurk for the first time, you will need to configure it. 
        - You will see a heading ‘Databases’. Right-click on this and create a new database.  A new window will open. Choose a name for your database and click on ‘save’.
    	
    3. In the previous step, you created a database. In this step, we will configure the database connection. You will need the name of your database for this.
-   - Open the lingoturk/conf/application.conf file in any text editor. 
+   - Open the `lingoturk/conf/application.conf` file in any text editor. 
    - Look for the line default.url="postgres://USERNAME:PASSWORD@URL/DATABASE_NAME?characterEncoding=utf8". You are going to replace a few of these words:
      - Replace the USERNAME in this line with ‘postgres’ (without the apostrophes).
      - Replace the PASSWORD with the password that you entered during the PostgreSQL installation.
